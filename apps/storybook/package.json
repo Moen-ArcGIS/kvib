@@ -42,7 +42,7 @@
     "babel-loader": "^10.0.0",
     "chromatic": "^11.28.2",
     "magic-string": "^0.30.17",
-    "postcss": "^8.5.4",
+    "postcss": "^8.5.26",
     "raw-loader": "^4.0.2",
     "react": "^19.1.0",
     "react-docgen": "^8.0.0",
